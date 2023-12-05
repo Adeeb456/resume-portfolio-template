@@ -1,7 +1,7 @@
 <div align="center">
 
   <img src="assets/logo.png" alt="logo" width="200" height="auto" />
-  <h1>Portfolio 2</h1>
+  <h1>Portfolio 3</h1>
   
   <p>
     This is a portfolio web template using Bootstrap, designed by Bootstrapmade. 
